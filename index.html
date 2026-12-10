@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+    <title>Golden Exchange | Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>✦ GOLDEN<span> EXCHANGE</span></h2>
+        <p>GLOBAL CURRENCY CONVERTER</p>
+    </header>
+
+    <main class="container">
+
+        <div class="converter-card">
+
+            <div class="gold-icon">✦</div>
+
+            <div class="heading">
+                <h1>Currency Converter</h1>
+                <p>Discover the value of money worldwide.</p>
+            </div>
+
+            <label for="amount">Enter Amount</label>
+            <input
+                type="number"
+                id="amount"
+                value="100"
+                min="0.01"
+                step="any"
+                placeholder="Enter amount"
+            >
+
+            <div class="currency-section">
+
+                <div class="currency-box">
+                    <label for="fromCurrency">From</label>
+                    <select id="fromCurrency"></select>
+                    <small id="fromCountry">Select country</small>
+                </div>
+
+                <button id="swapBtn" title="Swap currencies">⇄</button>
+
+                <div class="currency-box">
+                    <label for="toCurrency">To</label>
+                    <select id="toCurrency"></select>
+                    <small id="toCountry">Select country</small>
+                </div>
+
+            </div>
+
+            <button id="convertBtn">
+                CONVERT CURRENCY ✦
+            </button>
+
+            <div class="result-box">
+                <p>YOUR CONVERTED AMOUNT</p>
+                <h2 id="result">₹0.00</h2>
+                <div class="gold-line"></div>
+                <p id="rate">Exchange rate will appear here</p>
+            </div>
+
+            <p id="status">✦ Ready to exchange</p>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>✦ GOLDEN EXCHANGE | POWERED BY GLOBAL CURRENCY DATA ✦</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
